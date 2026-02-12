@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\bin\Debug\Asignar_DASTRUAct8.exe.config
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\bin\Debug\Asignar_DASTRUAct8.exe
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\bin\Debug\Asignar_DASTRUAct8.pdb
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\obj\Debug\Asignar_DASTRUAct8.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\obj\Debug\Asignar_DASTRUAct8.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\obj\Debug\Asignar_DASTRUAct8.exe
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\obj\Debug\Asignar_DASTRUAct8.pdb
+C:\Users\ACT-STUDENT\Desktop\Asignar_DASTRUAct8\Asignar_DASTRUAct8\obj\Debug\Asignar_DASTRUAct8.exe.config
